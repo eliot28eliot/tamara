@@ -3,7 +3,7 @@
 //SCK	D1
 //SDA	D2
 
-
+// skuska mojej vetvy
 
 #include <Arduino.h>
 #include "display_wrapper.h"
